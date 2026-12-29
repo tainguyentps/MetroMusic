@@ -8,7 +8,7 @@
      the train's own bounding box rather than on the drawing's, so it sits in the middle of the mask.
 
      Kept in step with the foreground by hand: both come out of the same run of trace.py. -->
-<vector xmlns:android="http://android.com"
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="24"
