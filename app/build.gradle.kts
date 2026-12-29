@@ -61,7 +61,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = 9
-        versionName = "1.6"
+        versionName = "2.0"
 
         // The date this version was released, shown on the about page. A literal beside the version
         // rather than the moment of the build: `Date()` here would change on every configure, so no
