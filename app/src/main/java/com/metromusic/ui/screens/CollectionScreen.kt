@@ -102,7 +102,7 @@ fun CollectionScreen(onNavigate: (Screen) -> Unit) {
             // The app's own name as the big title, and no overline above it. "METROMUSIC /
             // collection" said the same thing twice and cost a line of height at the top of the one
             // screen where height is the scarce thing — the sections underneath want every pixel.
-            title = stringResource(R.string.app_name),
+            title = stringResource(R.string.app_name).lowercase(),
             overline = null,
             // The same drawing the shell puts behind every other page, so the wallpaper does not
             // change when you leave the panorama — here it parallaxes, there it stays put.

@@ -12,7 +12,7 @@
     that.
 -->
 <resources>
-    <string name="app_name">MetroMusic</string>
+    <string name="app_name">Music+</string>
     <!-- Name of the notification channel the playback notification lives in; the user sees it
          in the system's per-app notification settings. -->
     <string name="playback_channel">Now playing</string>
